@@ -57,15 +57,7 @@ public class ProjectsController : ControllerBase
         return Ok(result);
     }
 
-    /// <summary>
-    /// Creates a new project.
-    /// </summary>
-    /// <param name="command">The command containing the project details.</param>
-    /// <param name="cancellationToken">A cancellation token.</param>
-    /// <returns>The identifier of the created project.</returns>
     [HttpPost]
-    [ProducesResponseType(typeof(Guid), StatusCodes.Status201Created)]
-    [ProducesResponseType(StatusCodes.Status400BadRequest)]
     public async Task<IActionResult> CreateProject([FromBody] CreateProjectCommand command, CancellationToken cancellationToken)
     {
         var id = await _mediator.Send(command, cancellationToken);
