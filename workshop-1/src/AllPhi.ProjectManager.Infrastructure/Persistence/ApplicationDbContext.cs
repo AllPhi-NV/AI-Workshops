@@ -76,9 +76,6 @@ public class ApplicationDbContext : DbContext, IApplicationDbContext
             entity.Property(t => t.AssignedTo)
                 .HasMaxLength(200);
 
-            entity.Property(t => t.CompletionNote)
-                .HasMaxLength(2000);
-
             entity.HasQueryFilter(t => !t.IsDeleted);
 
             entity.HasMany(t => t.Comments)

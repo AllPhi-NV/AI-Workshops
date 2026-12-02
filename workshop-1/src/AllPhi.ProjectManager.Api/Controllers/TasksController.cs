@@ -1,5 +1,4 @@
 using AllPhi.ProjectManager.Application.Comments.Commands.AddComment;
-using AllPhi.ProjectManager.Application.Tasks.Commands.CompleteTaskItem;
 using AllPhi.ProjectManager.Application.Tasks.Commands.CreateTaskItem;
 using AllPhi.ProjectManager.Application.Tasks.Commands.DeleteTaskItem;
 using AllPhi.ProjectManager.Application.Tasks.Commands.UpdateTaskItem;
@@ -94,28 +93,6 @@ public class TasksController : ControllerBase
     [ProducesResponseType(StatusCodes.Status400BadRequest)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<IActionResult> UpdateTask(Guid id, [FromBody] UpdateTaskItemCommand command, CancellationToken cancellationToken)
-    {
-        if (id != command.Id)
-        {
-            return BadRequest(new { error = "Route ID does not match command ID." });
-        }
-
-        await _mediator.Send(command, cancellationToken);
-        return NoContent();
-    }
-
-    /// <summary>
-    /// Marks a task item as completed.
-    /// </summary>
-    /// <param name="id">The unique identifier of the task item to complete.</param>
-    /// <param name="command">The command containing completion details.</param>
-    /// <param name="cancellationToken">A cancellation token.</param>
-    /// <returns>No content on success.</returns>
-    [HttpPost("{id:guid}/complete")]
-    [ProducesResponseType(StatusCodes.Status204NoContent)]
-    [ProducesResponseType(StatusCodes.Status400BadRequest)]
-    [ProducesResponseType(StatusCodes.Status404NotFound)]
-    public async Task<IActionResult> CompleteTask(Guid id, [FromBody] CompleteTaskItemCommand command, CancellationToken cancellationToken)
     {
         if (id != command.Id)
         {

@@ -44,8 +44,6 @@ public class GetTaskByIdQueryHandler : IRequestHandler<GetTaskByIdQuery, TaskDet
             Priority = taskItem.Priority.ToString(),
             AssignedTo = taskItem.AssignedTo,
             DueDate = taskItem.DueDate,
-            CompletedAt = taskItem.CompletedAt,
-            CompletionNote = taskItem.CompletionNote,
             CreatedAt = taskItem.CreatedAt,
             UpdatedAt = taskItem.UpdatedAt,
             Comments = taskItem.Comments.Select(c => new CommentDto

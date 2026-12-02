@@ -175,13 +175,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                         .HasMaxLength(200)
                         .HasColumnType("TEXT");
 
-                    b.Property<DateTimeOffset?>("CompletedAt")
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("CompletionNote")
-                        .HasMaxLength(2000)
-                        .HasColumnType("TEXT");
-
                     b.Property<DateTimeOffset>("CreatedAt")
                         .HasColumnType("TEXT");
 
@@ -223,8 +216,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                         {
                             Id = new Guid("aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"),
                             AssignedTo = "Lena De Smedt",
-                            CompletedAt = new DateTimeOffset(new DateTime(2025, 12, 8, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            CompletionNote = "Designs approved by stakeholders. Moving to implementation.",
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 11, 26, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Create wireframes and mockups for the new navigation structure.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 12, 10, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
@@ -321,8 +312,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                         {
                             Id = new Guid("20202020-2020-2020-2020-202020202020"),
                             AssignedTo = "Joris Claes",
-                            CompletedAt = new DateTimeOffset(new DateTime(2025, 6, 23, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            CompletionNote = "Tested with sandbox environment. Ready for production.",
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 5, 26, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Configure Stripe API keys and implement payment intent flow.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 6, 25, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
@@ -337,8 +326,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                         {
                             Id = new Guid("30303030-3030-3030-3030-303030303030"),
                             AssignedTo = "Lena De Smedt",
-                            CompletedAt = new DateTimeOffset(new DateTime(2025, 7, 7, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            CompletionNote = "All payment flows tested successfully.",
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 6, 5, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Add PayPal SDK and create checkout button with order capture.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 7, 10, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
@@ -353,8 +340,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                         {
                             Id = new Guid("40404040-4040-4040-4040-404040404040"),
                             AssignedTo = "Joris Claes",
-                            CompletedAt = new DateTimeOffset(new DateTime(2025, 7, 20, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            CompletionNote = "Error handling complete. Monitoring in place.",
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 6, 15, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Implement retry logic and user notifications for failed transactions.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 7, 25, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),

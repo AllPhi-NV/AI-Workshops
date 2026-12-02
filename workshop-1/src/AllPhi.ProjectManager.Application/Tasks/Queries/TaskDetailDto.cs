@@ -41,16 +41,6 @@ public record TaskDetailDto
     public DateTimeOffset? DueDate { get; init; }
 
     /// <summary>
-    /// Gets the timestamp when the task item was completed.
-    /// </summary>
-    public DateTimeOffset? CompletedAt { get; init; }
-
-    /// <summary>
-    /// Gets the completion note added when the task was marked as done.
-    /// </summary>
-    public string? CompletionNote { get; init; }
-
-    /// <summary>
     /// Gets the timestamp when the task item was created.
     /// </summary>
     public required DateTimeOffset CreatedAt { get; init; }

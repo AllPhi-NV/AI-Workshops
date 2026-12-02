@@ -55,16 +55,6 @@ public class TaskItem
     public DateTimeOffset? DueDate { get; private set; }
 
     /// <summary>
-    /// Gets the timestamp when the task was completed.
-    /// </summary>
-    public DateTimeOffset? CompletedAt { get; private set; }
-
-    /// <summary>
-    /// Gets the completion note added when the task was marked as done.
-    /// </summary>
-    public string? CompletionNote { get; private set; }
-
-    /// <summary>
     /// Gets the timestamp when the task was created.
     /// </summary>
     public DateTimeOffset CreatedAt { get; private set; }
@@ -116,8 +106,6 @@ public class TaskItem
             Priority = priority,
             AssignedTo = assignedTo,
             DueDate = dueDate,
-            CompletedAt = null,
-            CompletionNote = null,
             CreatedAt = now,
             UpdatedAt = now,
             IsDeleted = false
@@ -147,18 +135,6 @@ public class TaskItem
         Priority = priority;
         AssignedTo = assignedTo;
         DueDate = dueDate;
-        UpdatedAt = DateTimeOffset.UtcNow;
-    }
-
-    /// <summary>
-    /// Marks the task as completed with an optional completion note.
-    /// </summary>
-    /// <param name="completionNote">An optional note describing the completion of the task.</param>
-    public void Complete(string? completionNote)
-    {
-        Status = TaskItemStatus.Done;
-        CompletedAt = DateTimeOffset.UtcNow;
-        CompletionNote = completionNote;
         UpdatedAt = DateTimeOffset.UtcNow;
     }
 
