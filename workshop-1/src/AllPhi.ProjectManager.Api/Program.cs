@@ -47,12 +47,10 @@ if (!app.Environment.EnvironmentName.Equals("IntegrationTests", StringComparison
 // Configure the HTTP request pipeline
 if (app.Environment.IsDevelopment())
 {
+    app.UseDeveloperExceptionPage();
     app.UseSwagger();
     app.UseSwaggerUI();
 }
-
-// Global exception handling
-app.UseMiddleware<ExceptionHandlingMiddleware>();
 
 app.MapControllers();
 

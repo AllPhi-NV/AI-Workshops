@@ -47,12 +47,13 @@ public class ProjectsController : ControllerBase
     /// <param name="id">The unique identifier of the project.</param>
     /// <param name="cancellationToken">A cancellation token.</param>
     /// <returns>The project details.</returns>
-    [HttpGet("{id:guid}")]
+    [HttpGet("{id}")]
     [ProducesResponseType(typeof(ProjectDetailDto), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
-    public async Task<IActionResult> GetProject(Guid id, CancellationToken cancellationToken)
+    public async Task<IActionResult> GetProject(string id, CancellationToken cancellationToken)
     {
-        var query = new GetProjectByIdQuery(id);
+        var projectId = Guid.Parse(id);
+        var query = new GetProjectByIdQuery(projectId);
         var result = await _mediator.Send(query, cancellationToken);
         return Ok(result);
     }
