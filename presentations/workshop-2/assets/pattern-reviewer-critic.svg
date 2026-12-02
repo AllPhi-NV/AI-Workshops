@@ -1,0 +1,32 @@
+<svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" font-family="Calibri, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arrow4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1E9AD6"/>
+    </marker>
+  </defs>
+
+  <!-- Implement box -->
+  <rect x="15" y="90" width="250" height="110" rx="14" fill="#EDF2F7" stroke="#4E81A4" stroke-width="3"/>
+  <text x="140" y="140" text-anchor="middle" font-size="23" font-weight="700" fill="#0F2B3D">Agent</text>
+  <text x="140" y="172" text-anchor="middle" font-size="20" fill="#4E81A4">Implement</text>
+
+  <!-- Critic box (highlighted) -->
+  <rect x="325" y="90" width="250" height="110" rx="14" fill="#4E81A4" stroke="#0F2B3D" stroke-width="3"/>
+  <text x="450" y="140" text-anchor="middle" font-size="23" font-weight="700" fill="#F8FAFC">Agent</text>
+  <text x="450" y="172" text-anchor="middle" font-size="20" fill="#D6E6F0">Critic — reviews only</text>
+
+  <!-- Human box -->
+  <rect x="635" y="90" width="250" height="110" rx="14" fill="#D6E6F0" stroke="#0F2B3D" stroke-width="3"/>
+  <text x="760" y="140" text-anchor="middle" font-size="23" font-weight="700" fill="#0F2B3D">Human</text>
+  <text x="760" y="172" text-anchor="middle" font-size="20" fill="#0F2B3D">Final decision</text>
+
+  <!-- Arrows -->
+  <line x1="267" y1="145" x2="321" y2="145" stroke="#1E9AD6" stroke-width="4" marker-end="url(#arrow4)"/>
+  <text x="294" y="118" text-anchor="middle" font-size="16" fill="#8C8F93" font-style="italic">output</text>
+
+  <line x1="577" y1="145" x2="631" y2="145" stroke="#1E9AD6" stroke-width="4" marker-end="url(#arrow4)"/>
+  <text x="604" y="118" text-anchor="middle" font-size="16" fill="#8C8F93" font-style="italic">triaged findings</text>
+
+  <!-- Caption -->
+  <text x="450" y="250" text-anchor="middle" font-size="19" fill="#8C8F93" font-style="italic">Fresh session, no stake in the implementation — its only job is to critique</text>
+</svg>

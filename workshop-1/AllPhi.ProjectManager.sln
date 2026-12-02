@@ -1,0 +1,49 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllPhi.ProjectManager.Api", "src\AllPhi.ProjectManager.Api\AllPhi.ProjectManager.Api.csproj", "{AC9F7BB1-8161-435B-93A0-8253F76AF8F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllPhi.ProjectManager.Application", "src\AllPhi.ProjectManager.Application\AllPhi.ProjectManager.Application.csproj", "{5C4A650B-BA1B-46E9-B5F1-B839B6A6FC95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllPhi.ProjectManager.Domain", "src\AllPhi.ProjectManager.Domain\AllPhi.ProjectManager.Domain.csproj", "{B622B9FA-D940-40BD-8153-E91D3C04E579}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllPhi.ProjectManager.Infrastructure", "src\AllPhi.ProjectManager.Infrastructure\AllPhi.ProjectManager.Infrastructure.csproj", "{A2A78A15-BF80-4586-8E2A-8C4CA068F044}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllPhi.ProjectManager.UnitTests", "tests\AllPhi.ProjectManager.UnitTests\AllPhi.ProjectManager.UnitTests.csproj", "{B8D218E6-77D3-4FF1-A98A-ABA2286764F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllPhi.ProjectManager.IntegrationTests", "tests\AllPhi.ProjectManager.IntegrationTests\AllPhi.ProjectManager.IntegrationTests.csproj", "{8D03C340-88E2-4FC2-A9EF-EDABC820CE7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC9F7BB1-8161-435B-93A0-8253F76AF8F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC9F7BB1-8161-435B-93A0-8253F76AF8F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC9F7BB1-8161-435B-93A0-8253F76AF8F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC9F7BB1-8161-435B-93A0-8253F76AF8F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C4A650B-BA1B-46E9-B5F1-B839B6A6FC95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C4A650B-BA1B-46E9-B5F1-B839B6A6FC95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C4A650B-BA1B-46E9-B5F1-B839B6A6FC95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C4A650B-BA1B-46E9-B5F1-B839B6A6FC95}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B622B9FA-D940-40BD-8153-E91D3C04E579}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B622B9FA-D940-40BD-8153-E91D3C04E579}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B622B9FA-D940-40BD-8153-E91D3C04E579}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B622B9FA-D940-40BD-8153-E91D3C04E579}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2A78A15-BF80-4586-8E2A-8C4CA068F044}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2A78A15-BF80-4586-8E2A-8C4CA068F044}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2A78A15-BF80-4586-8E2A-8C4CA068F044}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2A78A15-BF80-4586-8E2A-8C4CA068F044}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8D218E6-77D3-4FF1-A98A-ABA2286764F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8D218E6-77D3-4FF1-A98A-ABA2286764F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8D218E6-77D3-4FF1-A98A-ABA2286764F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8D218E6-77D3-4FF1-A98A-ABA2286764F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D03C340-88E2-4FC2-A9EF-EDABC820CE7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D03C340-88E2-4FC2-A9EF-EDABC820CE7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D03C340-88E2-4FC2-A9EF-EDABC820CE7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D03C340-88E2-4FC2-A9EF-EDABC820CE7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

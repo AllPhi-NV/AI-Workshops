@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qyf/b+JOrDs=",
+  "success": true,
+  "projectFilePath": "/Users/gelootn/SourceCode/AllPhi/AI-Workshop/workshop-1/src/AllPhi.ProjectManager.Application/AllPhi.ProjectManager.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/gelootn/.nuget/packages/fluentvalidation/11.12.0/fluentvalidation.11.12.0.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/mediatr/12.5.0/mediatr.12.5.0.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.entityframeworkcore/9.0.23/microsoft.entityframeworkcore.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.entityframeworkcore.abstractions/9.0.23/microsoft.entityframeworkcore.abstractions.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.entityframeworkcore.analyzers/9.0.23/microsoft.entityframeworkcore.analyzers.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.caching.abstractions/9.0.23/microsoft.extensions.caching.abstractions.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.caching.memory/9.0.23/microsoft.extensions.caching.memory.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.dependencyinjection/9.0.23/microsoft.extensions.dependencyinjection.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.23/microsoft.extensions.dependencyinjection.abstractions.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.logging/9.0.23/microsoft.extensions.logging.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.logging.abstractions/9.0.23/microsoft.extensions.logging.abstractions.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.options/9.0.23/microsoft.extensions.options.9.0.23.nupkg.sha512",
+    "/Users/gelootn/.nuget/packages/microsoft.extensions.primitives/9.0.23/microsoft.extensions.primitives.9.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}
