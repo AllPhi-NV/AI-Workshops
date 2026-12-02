@@ -43,12 +43,6 @@ public class ExceptionHandlingMiddleware
             context.Response.ContentType = "application/json";
             await context.Response.WriteAsJsonAsync(new { errors = ex.Errors });
         }
-        catch (InvalidOperationException ex)
-        {
-            context.Response.StatusCode = StatusCodes.Status409Conflict;
-            context.Response.ContentType = "application/json";
-            await context.Response.WriteAsJsonAsync(new { error = ex.Message });
-        }
         catch (Exception ex)
         {
             _logger.LogError(ex, "Unhandled exception");

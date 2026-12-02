@@ -1,11 +1,9 @@
 using AllPhi.ProjectManager.Application.Comments.Commands.AddComment;
-using AllPhi.ProjectManager.Application.Tasks.Commands.BulkUpdateTaskStatus;
 using AllPhi.ProjectManager.Application.Tasks.Commands.CompleteTaskItem;
 using AllPhi.ProjectManager.Application.Tasks.Commands.CreateTaskItem;
 using AllPhi.ProjectManager.Application.Tasks.Commands.DeleteTaskItem;
 using AllPhi.ProjectManager.Application.Tasks.Commands.UpdateTaskItem;
 using AllPhi.ProjectManager.Application.Tasks.Queries;
-using AllPhi.ProjectManager.Application.Tasks.Queries.GetOverdueTasks;
 using AllPhi.ProjectManager.Application.Tasks.Queries.GetTaskById;
 using AllPhi.ProjectManager.Application.Tasks.Queries.ListTasksByProject;
 using MediatR;
@@ -142,36 +140,6 @@ public class TasksController : ControllerBase
         var command = new DeleteTaskItemCommand(id);
         await _mediator.Send(command, cancellationToken);
         return NoContent();
-    }
-
-    /// <summary>
-    /// Returns all tasks across all projects that are past their due date.
-    /// </summary>
-    /// <param name="cancellationToken">A cancellation token.</param>
-    /// <returns>A list of overdue tasks, ordered by due date.</returns>
-    [HttpGet("overdue")]
-    [ProducesResponseType(typeof(List<OverdueTaskDto>), StatusCodes.Status200OK)]
-    public async Task<IActionResult> GetOverdueTasks(CancellationToken cancellationToken)
-    {
-        var result = await _mediator.Send(new GetOverdueTasksQuery(), cancellationToken);
-        return Ok(result);
-    }
-
-    /// <summary>
-    /// Updates the status of multiple tasks in a single request.
-    /// </summary>
-    /// <param name="command">The command containing the task IDs and the new status.</param>
-    /// <param name="cancellationToken">A cancellation token.</param>
-    /// <returns>The counts of tasks updated and skipped.</returns>
-    [HttpPost("bulk-status")]
-    [ProducesResponseType(typeof(BulkUpdateTaskStatusResult), StatusCodes.Status200OK)]
-    [ProducesResponseType(StatusCodes.Status400BadRequest)]
-    public async Task<IActionResult> BulkUpdateStatus(
-        [FromBody] BulkUpdateTaskStatusCommand command,
-        CancellationToken cancellationToken)
-    {
-        var result = await _mediator.Send(command, cancellationToken);
-        return Ok(result);
     }
 
     /// <summary>

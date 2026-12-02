@@ -56,30 +56,14 @@ These are the rules most often broken, and the breakages pass the unit test suit
   `Include` is silently discarded when the query projects to a non-entity type, and there is
   deliberately no `TaskItem.Project` navigation property. `Include` is correct only when you are
   loading entities to mutate them (e.g. loading a project with its tasks in order to archive them).
-- **`DateTimeOffset` columns support only equality in a query — never `<`, `>`, `<=`, `>=`, or
-  `OrderBy`.** SQLite's EF Core provider refuses to translate any of those on a `DateTimeOffset`
-  column (stored values may carry different offsets, so a naive comparison or sort would not
-  reflect the true point on the UTC timeline) and throws `InvalidOperationException` at query
-  time — a real handler test with the SQLite fixture catches this; a `Mock<DbSet<T>>` test does
-  not, because it runs LINQ-to-objects. **Load the rows with only translatable filters (status,
-  IDs, equality) via `ToListAsync()`, then apply the date comparison and any ordering by that
-  column afterwards, in memory.** See `GetOverdueTasksQueryHandler` for the pattern: it filters
-  by `Status` in SQL, then filters `DueDate < now` and orders by `DueDate` after materialisation.
-- **Anything else SQLite cannot evaluate per row must also be computed after `ToListAsync()`** —
-  never inside the projection. This includes `TimeSpan.TotalDays`, other `DateTimeOffset`
-  arithmetic, and ISO week numbers (`System.Globalization.ISOWeek`).
+- **Anything SQLite cannot evaluate per row must be computed after `ToListAsync()`** — never
+  inside the projection. This includes `TimeSpan.TotalDays`, `DateTimeOffset` arithmetic, and
+  ISO week numbers (`System.Globalization.ISOWeek`).
 - **Do not use computed entity properties inside a query.** `TaskItem.IsOverdue` is computed in
-  memory and cannot be translated to SQL. Use it in business logic and tests; in query handlers,
-  filter by `Status` in SQL and apply the `DueDate` comparison after materialisation, per the
-  `DateTimeOffset` rule above.
-- **Filter and order in the query when the column supports it, not after materialisation.** Put
-  translatable `.Where(...)` and `.OrderBy(...)` (equality, numeric, string, enum) before
-  `.ToListAsync()`. The `DateTimeOffset` rule above is the one deliberate exception.
-- **A single-query `join` is not guaranteed to translate.** If an EF query-syntax `join` combined
-  with a `where` clause throws `InvalidOperationException: ... could not be translated`, fall
-  back to loading the primary rows first, then resolving the related data with a second
-  `.Where(x => ids.Contains(x.Id))` query and joining in memory (see
-  `GetOverdueTasksQueryHandler`). Try the single-query join first; fall back only if it fails.
+  memory and cannot be translated to SQL. Use it in business logic and tests; in query handlers
+  write the equivalent explicit comparison (`DueDate < now && (Status == Todo || Status == InProgress)`).
+- **Filter and order in the query, not after materialisation.** Put `.Where(...)` and
+  `.OrderBy(...)` before `.ToListAsync()`.
 
 ## Database
 

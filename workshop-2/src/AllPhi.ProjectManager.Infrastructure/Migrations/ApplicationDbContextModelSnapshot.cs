@@ -15,7 +15,7 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
-            modelBuilder.HasAnnotation("ProductVersion", "9.0.18");
+            modelBuilder.HasAnnotation("ProductVersion", "9.0.16");
 
             modelBuilder.Entity("AllPhi.ProjectManager.Domain.Entities.Comment", b =>
                 {
@@ -171,9 +171,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("TEXT");
 
-                    b.Property<DateTimeOffset?>("ArchivedAt")
-                        .HasColumnType("TEXT");
-
                     b.Property<string>("AssignedTo")
                         .HasMaxLength(200)
                         .HasColumnType("TEXT");
@@ -194,9 +191,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
 
                     b.Property<DateTimeOffset?>("DueDate")
                         .HasColumnType("TEXT");
-
-                    b.Property<bool>("IsArchived")
-                        .HasColumnType("INTEGER");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("INTEGER");
@@ -234,7 +228,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 11, 26, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Create wireframes and mockups for the new navigation structure.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 12, 10, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 2,
                             ProjectId = new Guid("11111111-1111-1111-1111-111111111111"),
@@ -249,7 +242,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 12, 11, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Update CSS grid and flexbox for mobile and tablet breakpoints.",
                             DueDate = new DateTimeOffset(new DateTime(2026, 6, 15, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 3,
                             ProjectId = new Guid("11111111-1111-1111-1111-111111111111"),
@@ -264,7 +256,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 12, 16, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Ensure WCAG 2.1 AA compliance for screen readers and keyboard navigation.",
                             DueDate = new DateTimeOffset(new DateTime(2026, 7, 1, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 1,
                             ProjectId = new Guid("11111111-1111-1111-1111-111111111111"),
@@ -278,7 +269,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2026, 5, 1, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Reduce page load time by optimizing images and lazy loading components.",
                             DueDate = new DateTimeOffset(new DateTime(2026, 8, 1, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 0,
                             ProjectId = new Guid("11111111-1111-1111-1111-111111111111"),
@@ -293,7 +283,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2026, 5, 1, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Create database schema for employee profiles, roles, and permissions.",
                             DueDate = new DateTimeOffset(new DateTime(2026, 6, 10, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 2,
                             ProjectId = new Guid("22222222-2222-2222-2222-222222222222"),
@@ -308,7 +297,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2026, 5, 3, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Implement multi-step form for new employee registration and document upload.",
                             DueDate = new DateTimeOffset(new DateTime(2026, 6, 20, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 1,
                             ProjectId = new Guid("22222222-2222-2222-2222-222222222222"),
@@ -322,7 +310,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2026, 5, 6, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Connect HR system to existing payroll API for salary data sync.",
                             DueDate = new DateTimeOffset(new DateTime(2026, 7, 15, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 0,
                             ProjectId = new Guid("22222222-2222-2222-2222-222222222222"),
@@ -339,7 +326,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 5, 26, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Configure Stripe API keys and implement payment intent flow.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 6, 25, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 3,
                             ProjectId = new Guid("33333333-3333-3333-3333-333333333333"),
@@ -356,7 +342,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 6, 5, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Add PayPal SDK and create checkout button with order capture.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 7, 10, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 2,
                             ProjectId = new Guid("33333333-3333-3333-3333-333333333333"),
@@ -373,7 +358,6 @@ namespace AllPhi.ProjectManager.Infrastructure.Migrations
                             CreatedAt = new DateTimeOffset(new DateTime(2025, 6, 15, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
                             Description = "Implement retry logic and user notifications for failed transactions.",
                             DueDate = new DateTimeOffset(new DateTime(2025, 7, 25, 10, 0, 0, 0, DateTimeKind.Unspecified), new TimeSpan(0, 0, 0, 0, 0)),
-                            IsArchived = false,
                             IsDeleted = false,
                             Priority = 1,
                             ProjectId = new Guid("33333333-3333-3333-3333-333333333333"),

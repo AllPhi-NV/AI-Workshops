@@ -1,7 +1,6 @@
 using AllPhi.ProjectManager.Application.Projects.Commands.ArchiveProject;
 using AllPhi.ProjectManager.Application.Projects.Commands.CreateProject;
 using AllPhi.ProjectManager.Application.Projects.Commands.DeleteProject;
-using AllPhi.ProjectManager.Application.Projects.Commands.UnarchiveProject;
 using AllPhi.ProjectManager.Application.Projects.Commands.UpdateProject;
 using AllPhi.ProjectManager.Application.Projects.Queries;
 using AllPhi.ProjectManager.Application.Projects.Queries.GetProjectById;
@@ -113,34 +112,17 @@ public class ProjectsController : ControllerBase
     }
 
     /// <summary>
-    /// Archives a project and all of its open tasks.
+    /// Archives a project.
     /// </summary>
-    /// <param name="id">The project ID.</param>
+    /// <param name="id">The unique identifier of the project to archive.</param>
     /// <param name="cancellationToken">A cancellation token.</param>
-    /// <returns>No content on success.</returns>
-    [HttpPost("{id:guid}/archive")]
-    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    /// <returns>The archived project.</returns>
+    [HttpPut("{id:guid}/archive")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
-    [ProducesResponseType(StatusCodes.Status409Conflict)]
     public async Task<IActionResult> ArchiveProject(Guid id, CancellationToken cancellationToken)
     {
         await _mediator.Send(new ArchiveProjectCommand(id), cancellationToken);
-        return NoContent();
-    }
-
-    /// <summary>
-    /// Restores an archived project to Active status.
-    /// </summary>
-    /// <param name="id">The project ID.</param>
-    /// <param name="cancellationToken">A cancellation token.</param>
-    /// <returns>No content on success.</returns>
-    [HttpPost("{id:guid}/unarchive")]
-    [ProducesResponseType(StatusCodes.Status204NoContent)]
-    [ProducesResponseType(StatusCodes.Status404NotFound)]
-    [ProducesResponseType(StatusCodes.Status409Conflict)]
-    public async Task<IActionResult> UnarchiveProject(Guid id, CancellationToken cancellationToken)
-    {
-        await _mediator.Send(new UnarchiveProjectCommand(id), cancellationToken);
-        return NoContent();
+        return Ok();
     }
 }

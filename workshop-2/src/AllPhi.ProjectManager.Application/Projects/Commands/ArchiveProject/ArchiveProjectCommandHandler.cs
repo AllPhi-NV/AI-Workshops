@@ -7,8 +7,8 @@ using Microsoft.EntityFrameworkCore;
 namespace AllPhi.ProjectManager.Application.Projects.Commands.ArchiveProject;
 
 /// <summary>
-/// Handles <see cref="ArchiveProjectCommand"/> by loading the project with its tasks
-/// and calling <see cref="Project.Archive"/>.
+/// Handles <see cref="ArchiveProjectCommand"/> by loading the project and calling
+/// <see cref="Project.Archive"/>.
 /// </summary>
 public class ArchiveProjectCommandHandler : IRequestHandler<ArchiveProjectCommand>
 {
@@ -24,16 +24,14 @@ public class ArchiveProjectCommandHandler : IRequestHandler<ArchiveProjectComman
     }
 
     /// <summary>
-    /// Handles the archiving of a project and its open tasks.
+    /// Handles the archiving of a project.
     /// </summary>
     /// <param name="request">The archive project command containing the project identifier.</param>
     /// <param name="cancellationToken">The cancellation token.</param>
     /// <exception cref="NotFoundException">Thrown when the project does not exist.</exception>
-    /// <exception cref="InvalidOperationException">Thrown when the project is already archived.</exception>
     public async Task Handle(ArchiveProjectCommand request, CancellationToken cancellationToken)
     {
         var project = await _context.Projects
-            .Include(p => p.Tasks)
             .FirstOrDefaultAsync(p => p.Id == request.Id, cancellationToken)
             ?? throw new NotFoundException(nameof(Project), request.Id);
 

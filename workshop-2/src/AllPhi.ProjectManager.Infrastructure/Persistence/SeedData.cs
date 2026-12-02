@@ -94,9 +94,7 @@ public static class SeedData
                 CompletionNote = "Designs approved by stakeholders. Moving to implementation.",
                 CreatedAt = sixMonthsAgo,
                 UpdatedAt = sixMonthsAgo.AddDays(12),
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             },
             new
             {
@@ -112,9 +110,7 @@ public static class SeedData
                 CompletionNote = (string?)null,
                 CreatedAt = sixMonthsAgo.AddDays(15),
                 UpdatedAt = baseTimestamp,
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             },
             new
             {
@@ -130,9 +126,7 @@ public static class SeedData
                 CompletionNote = (string?)null,
                 CreatedAt = sixMonthsAgo.AddDays(20),
                 UpdatedAt = sixMonthsAgo.AddDays(20),
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             },
             new
             {
@@ -148,9 +142,7 @@ public static class SeedData
                 CompletionNote = (string?)null,
                 CreatedAt = baseTimestamp,
                 UpdatedAt = baseTimestamp,
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             }
         );
 
@@ -170,9 +162,7 @@ public static class SeedData
                 CompletionNote = (string?)null,
                 CreatedAt = baseTimestamp,
                 UpdatedAt = baseTimestamp,
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             },
             new
             {
@@ -188,9 +178,7 @@ public static class SeedData
                 CompletionNote = (string?)null,
                 CreatedAt = baseTimestamp.AddDays(2),
                 UpdatedAt = baseTimestamp.AddDays(10),
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             },
             new
             {
@@ -206,9 +194,7 @@ public static class SeedData
                 CompletionNote = (string?)null,
                 CreatedAt = baseTimestamp.AddDays(5),
                 UpdatedAt = baseTimestamp.AddDays(5),
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             }
         );
 
@@ -228,9 +214,7 @@ public static class SeedData
                 CompletionNote = "Tested with sandbox environment. Ready for production.",
                 CreatedAt = twelveMonthsAgo,
                 UpdatedAt = twelveMonthsAgo.AddDays(28),
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             },
             new
             {
@@ -246,9 +230,7 @@ public static class SeedData
                 CompletionNote = "All payment flows tested successfully.",
                 CreatedAt = twelveMonthsAgo.AddDays(10),
                 UpdatedAt = twelveMonthsAgo.AddDays(42),
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             },
             new
             {
@@ -264,9 +246,7 @@ public static class SeedData
                 CompletionNote = "Error handling complete. Monitoring in place.",
                 CreatedAt = twelveMonthsAgo.AddDays(20),
                 UpdatedAt = twelveMonthsAgo.AddDays(55),
-                IsDeleted = false,
-                IsArchived = false,
-                ArchivedAt = (DateTimeOffset?)null
+                IsDeleted = false
             }
         );
 

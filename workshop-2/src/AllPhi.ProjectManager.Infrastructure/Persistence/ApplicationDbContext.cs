@@ -29,6 +29,11 @@ public class ApplicationDbContext : DbContext, IApplicationDbContext
     public DbSet<TaskItem> TaskItems => Set<TaskItem>();
 
     /// <summary>
+    /// Gets the DbSet of tasks.
+    /// </summary>
+    public IQueryable<TaskItem> Tasks => TaskItems;
+
+    /// <summary>
     /// Gets the DbSet of comments.
     /// </summary>
     public DbSet<Comment> Comments => Set<Comment>();

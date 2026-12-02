@@ -118,37 +118,11 @@ public class Project
     }
 
     /// <summary>
-    /// Archives the project, setting its status to <see cref="ProjectStatus.Archived"/>.
-    /// All open tasks (status <see cref="TaskItemStatus.Todo"/> or <see cref="TaskItemStatus.InProgress"/>)
-    /// are also archived when a project is archived.
+    /// Archives the project.
     /// </summary>
-    /// <exception cref="InvalidOperationException">Thrown if the project is already archived.</exception>
     public void Archive()
     {
-        if (Status == ProjectStatus.Archived)
-            throw new InvalidOperationException("Project is already archived.");
-
         Status = ProjectStatus.Archived;
-        UpdatedAt = DateTimeOffset.UtcNow;
-
-        foreach (var task in _tasks.Where(t =>
-            t.Status == TaskItemStatus.Todo || t.Status == TaskItemStatus.InProgress))
-        {
-            task.Archive();
-        }
-    }
-
-    /// <summary>
-    /// Restores an archived project to <see cref="ProjectStatus.Active"/> status.
-    /// Tasks are not automatically restored — they remain archived.
-    /// </summary>
-    /// <exception cref="InvalidOperationException">Thrown if the project is not currently archived.</exception>
-    public void Unarchive()
-    {
-        if (Status != ProjectStatus.Archived)
-            throw new InvalidOperationException("Only archived projects can be unarchived.");
-
-        Status = ProjectStatus.Active;
         UpdatedAt = DateTimeOffset.UtcNow;
     }
 }

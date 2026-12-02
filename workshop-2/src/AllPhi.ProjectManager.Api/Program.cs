@@ -41,6 +41,7 @@ if (!app.Environment.EnvironmentName.Equals("IntegrationTests", StringComparison
     {
         var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
         db.Database.Migrate();
+        Console.WriteLine($"Task items after migration: {db.Tasks.Count()}");
     }
 }
 

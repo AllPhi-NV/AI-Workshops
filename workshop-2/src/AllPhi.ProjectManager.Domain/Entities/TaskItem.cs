@@ -80,25 +80,6 @@ public class TaskItem
     public bool IsDeleted { get; private set; }
 
     /// <summary>
-    /// Gets a value indicating whether the task has been archived along with its project.
-    /// </summary>
-    public bool IsArchived { get; private set; }
-
-    /// <summary>
-    /// Gets the timestamp when the task was archived, or null if it has never been archived.
-    /// </summary>
-    public DateTimeOffset? ArchivedAt { get; private set; }
-
-    /// <summary>
-    /// Gets a value indicating whether the task has a due date in the past and its status
-    /// is still <see cref="TaskItemStatus.Todo"/> or <see cref="TaskItemStatus.InProgress"/>.
-    /// </summary>
-    public bool IsOverdue =>
-        DueDate.HasValue &&
-        DueDate.Value < DateTimeOffset.UtcNow &&
-        (Status == TaskItemStatus.Todo || Status == TaskItemStatus.InProgress);
-
-    /// <summary>
     /// Gets the collection of comments associated with this task.
     /// </summary>
     public IReadOnlyCollection<Comment> Comments => _comments;
@@ -187,22 +168,6 @@ public class TaskItem
     public void Delete()
     {
         IsDeleted = true;
-        UpdatedAt = DateTimeOffset.UtcNow;
-    }
-
-    /// <summary>
-    /// Archives the task. Used when the parent project is archived.
-    /// The task keeps its current <see cref="Status"/> for historical reference —
-    /// archival is tracked separately via <see cref="IsArchived"/>.
-    /// Archiving an already-archived task is a no-op.
-    /// </summary>
-    public void Archive()
-    {
-        if (IsArchived)
-            return;
-
-        IsArchived = true;
-        ArchivedAt = DateTimeOffset.UtcNow;
         UpdatedAt = DateTimeOffset.UtcNow;
     }
 }

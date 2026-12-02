@@ -30,10 +30,9 @@ public class DeleteTaskItemCommandHandler : IRequestHandler<DeleteTaskItemComman
     public async Task Handle(DeleteTaskItemCommand request, CancellationToken cancellationToken)
     {
         var taskItem = await _context.TaskItems
-            .FirstOrDefaultAsync(t => t.Id == request.Id, cancellationToken)
-            ?? throw new NotFoundException(nameof(TaskItem), request.Id);
+            .FirstOrDefaultAsync(t => t.Id == request.Id, cancellationToken);
 
-        taskItem.Delete();
+        taskItem!.Delete();
 
         await _context.SaveChangesAsync(cancellationToken);
     }

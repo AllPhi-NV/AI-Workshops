@@ -21,8 +21,5 @@ public class CreateTaskItemCommandValidator : AbstractValidator<CreateTaskItemCo
 
         RuleFor(x => x.Description)
             .MaximumLength(2000);
-
-        RuleFor(x => x.AssignedTo)
-            .MaximumLength(200);
     }
 }

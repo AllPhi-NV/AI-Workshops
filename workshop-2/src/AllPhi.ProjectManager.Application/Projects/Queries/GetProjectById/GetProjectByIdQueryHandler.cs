@@ -33,10 +33,32 @@ public class GetProjectByIdQueryHandler : IRequestHandler<GetProjectByIdQuery, P
     public async Task<ProjectDetailDto> Handle(GetProjectByIdQuery request, CancellationToken cancellationToken)
     {
         var project = await _context.Projects
-            .Include(p => p.Tasks)
-                .ThenInclude(t => t.Comments)
             .FirstOrDefaultAsync(p => p.Id == request.Id, cancellationToken)
             ?? throw new NotFoundException(nameof(Project), request.Id);
+
+        var tasks = await _context.TaskItems
+            .Where(t => t.ProjectId == project.Id)
+            .ToListAsync(cancellationToken);
+
+        var taskDtos = new List<TaskItemDto>();
+        foreach (var task in tasks)
+        {
+            // Executes one additional query per task instead of loading everything in one shot.
+            var comments = await _context.Comments
+                .Where(c => c.TaskItemId == task.Id)
+                .ToListAsync(cancellationToken);
+
+            taskDtos.Add(new TaskItemDto
+            {
+                Id = task.Id,
+                Title = task.Title,
+                Description = task.Description,
+                Status = task.Status.ToString(),
+                Priority = task.Priority.ToString(),
+                AssignedTo = task.AssignedTo,
+                DueDate = task.DueDate
+            });
+        }
 
         return new ProjectDetailDto
         {
@@ -46,16 +68,7 @@ public class GetProjectByIdQueryHandler : IRequestHandler<GetProjectByIdQuery, P
             Status = project.Status.ToString(),
             StartDate = project.StartDate,
             CreatedAt = project.CreatedAt,
-            Tasks = project.Tasks.Select(t => new TaskItemDto
-            {
-                Id = t.Id,
-                Title = t.Title,
-                Description = t.Description,
-                Status = t.Status.ToString(),
-                Priority = t.Priority.ToString(),
-                AssignedTo = t.AssignedTo,
-                DueDate = t.DueDate
-            }).ToList()
+            Tasks = taskDtos
         };
     }
 }
