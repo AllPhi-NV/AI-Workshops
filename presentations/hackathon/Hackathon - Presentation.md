@@ -189,11 +189,13 @@ footer: AllPhi — Hackathon: Building Together with AI
 
 # Before We Begin
 
+![bg right:30% 80%](assets/repo-qr.png)
+
 - Workshop 1 and Workshop 2 completed, or equivalent daily agent-mode experience
 - Your own AI coding assistant installed, authenticated, agent mode working
 - Sample repository on latest `main` — build passes
 - This is your real team — not a cross-team mix
-- https://allphi-belgium-nv.ghe.com/AllPhi-Be/AI-Workshops
+- https://github.com/AllPhi-NV/AI-Workshops
 
 > If your agent access isn't working, flag it now. Every round of today depends on it.
 

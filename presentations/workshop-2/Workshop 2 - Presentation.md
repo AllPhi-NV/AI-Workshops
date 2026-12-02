@@ -188,11 +188,13 @@ footer: AllPhi — Workshop 2: Advanced AI-Assisted Development
 
 # Before We Begin
 
+![bg right:30% 80%](assets/repo-qr.png)
+
 - Everything from Workshop 1: your AI coding assistant installed, authenticated, sample repo building
 - **CLI-based agent access**, if your tool provides one (e.g. Copilot CLI, Claude Code, Codex CLI)
   - Confirm you can run a basic command and get a response
 - Sample repository on latest `main` — `dotnet build` passes
-- https://allphi-belgium-nv.ghe.com/AllPhi-Be/AI-Workshops
+- https://github.com/AllPhi-NV/AI-Workshops
 
 > If your CLI-based agent access is not working, flag it now. Module 2 and Module 3 depend on it — this is a hard gate, not a nice-to-have.
 

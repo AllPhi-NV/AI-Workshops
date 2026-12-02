@@ -1,0 +1,61 @@
+<svg viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg" font-family="Calibri, 'Segoe UI', sans-serif">
+<text x="450" y="34" text-anchor="middle" font-size="21" fill="#0F2B3D">Which word comes next after <tspan font-weight="700" fill="#1E9AD6">“The weather today is very …”</tspan></text>
+<rect x="20" y="56" width="270" height="250" rx="14" fill="#F7FAFC" stroke="#CBD5E0" stroke-width="2"/>
+<text x="155" y="88" text-anchor="middle" font-size="21" font-weight="700" fill="#0F2B3D">Low temperature</text>
+<text x="155" y="111" text-anchor="middle" font-size="16" fill="#4E81A4" font-style="italic">predictable</text>
+<line x1="112" y1="128" x2="112" y2="292" stroke="#CBD5E0" stroke-width="1.5"/>
+<text x="104" y="151" text-anchor="end" font-size="17" fill="#0F2B3D">sunny</text>
+<rect x="113" y="134" width="116.2" height="22" rx="4" fill="#4E81A4"/>
+<text x="235.2" y="151" font-size="15" fill="#0F2B3D">83%</text>
+<text x="104" y="183" text-anchor="end" font-size="17" fill="#0F2B3D">warm</text>
+<rect x="113" y="166" width="15.4" height="22" rx="4" fill="#4E81A4"/>
+<text x="134.4" y="183" font-size="15" fill="#0F2B3D">11%</text>
+<text x="104" y="215" text-anchor="end" font-size="17" fill="#0F2B3D">cold</text>
+<rect x="113" y="198" width="5.6" height="22" rx="4" fill="#4E81A4"/>
+<text x="124.6" y="215" font-size="15" fill="#0F2B3D">4%</text>
+<text x="104" y="247" text-anchor="end" font-size="17" fill="#0F2B3D">windy</text>
+<rect x="113" y="230" width="3.0" height="22" rx="4" fill="#4E81A4"/>
+<text x="122.0" y="247" font-size="15" fill="#0F2B3D">2%</text>
+<text x="104" y="279" text-anchor="end" font-size="17" fill="#0F2B3D">strange</text>
+<rect x="113" y="262" width="3.0" height="22" rx="4" fill="#4E81A4"/>
+<text x="122.0" y="279" font-size="15" fill="#0F2B3D">1%</text>
+<rect x="315" y="56" width="270" height="250" rx="14" fill="#F7FAFC" stroke="#CBD5E0" stroke-width="2"/>
+<text x="450" y="88" text-anchor="middle" font-size="21" font-weight="700" fill="#0F2B3D">Default</text>
+<text x="450" y="111" text-anchor="middle" font-size="16" fill="#4E81A4" font-style="italic">as trained</text>
+<line x1="407" y1="128" x2="407" y2="292" stroke="#CBD5E0" stroke-width="1.5"/>
+<text x="399" y="151" text-anchor="end" font-size="17" fill="#0F2B3D">sunny</text>
+<rect x="408" y="134" width="77.0" height="22" rx="4" fill="#4E81A4"/>
+<text x="491.0" y="151" font-size="15" fill="#0F2B3D">55%</text>
+<text x="399" y="183" text-anchor="end" font-size="17" fill="#0F2B3D">warm</text>
+<rect x="408" y="166" width="28.0" height="22" rx="4" fill="#4E81A4"/>
+<text x="442.0" y="183" font-size="15" fill="#0F2B3D">20%</text>
+<text x="399" y="215" text-anchor="end" font-size="17" fill="#0F2B3D">cold</text>
+<rect x="408" y="198" width="16.8" height="22" rx="4" fill="#4E81A4"/>
+<text x="430.8" y="215" font-size="15" fill="#0F2B3D">12%</text>
+<text x="399" y="247" text-anchor="end" font-size="17" fill="#0F2B3D">windy</text>
+<rect x="408" y="230" width="11.2" height="22" rx="4" fill="#4E81A4"/>
+<text x="425.2" y="247" font-size="15" fill="#0F2B3D">8%</text>
+<text x="399" y="279" text-anchor="end" font-size="17" fill="#0F2B3D">strange</text>
+<rect x="408" y="262" width="7.0" height="22" rx="4" fill="#4E81A4"/>
+<text x="421.0" y="279" font-size="15" fill="#0F2B3D">5%</text>
+<rect x="610" y="56" width="270" height="250" rx="14" fill="#F7FAFC" stroke="#CBD5E0" stroke-width="2"/>
+<text x="745" y="88" text-anchor="middle" font-size="21" font-weight="700" fill="#0F2B3D">High temperature</text>
+<text x="745" y="111" text-anchor="middle" font-size="16" fill="#4E81A4" font-style="italic">varied</text>
+<line x1="702" y1="128" x2="702" y2="292" stroke="#CBD5E0" stroke-width="1.5"/>
+<text x="694" y="151" text-anchor="end" font-size="17" fill="#0F2B3D">sunny</text>
+<rect x="703" y="134" width="50.4" height="22" rx="4" fill="#4E81A4"/>
+<text x="759.4" y="151" font-size="15" fill="#0F2B3D">36%</text>
+<text x="694" y="183" text-anchor="end" font-size="17" fill="#0F2B3D">warm</text>
+<rect x="703" y="166" width="30.8" height="22" rx="4" fill="#4E81A4"/>
+<text x="739.8" y="183" font-size="15" fill="#0F2B3D">22%</text>
+<text x="694" y="215" text-anchor="end" font-size="17" fill="#0F2B3D">cold</text>
+<rect x="703" y="198" width="23.8" height="22" rx="4" fill="#4E81A4"/>
+<text x="732.8" y="215" font-size="15" fill="#0F2B3D">17%</text>
+<text x="694" y="247" text-anchor="end" font-size="17" fill="#0F2B3D">windy</text>
+<rect x="703" y="230" width="19.6" height="22" rx="4" fill="#4E81A4"/>
+<text x="728.6" y="247" font-size="15" fill="#0F2B3D">14%</text>
+<text x="694" y="279" text-anchor="end" font-size="17" fill="#0F2B3D">strange</text>
+<rect x="703" y="262" width="15.4" height="22" rx="4" fill="#4E81A4"/>
+<text x="724.4" y="279" font-size="15" fill="#0F2B3D">11%</text>
+<text x="450" y="342" text-anchor="middle" font-size="20" fill="#8C8F93" font-style="italic">Same model, same prediction — temperature only changes how sharply it picks the favourite</text>
+</svg>
