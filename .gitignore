@@ -1,2 +1,71 @@
-
 .DS_Store
+
+## .NET build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+## Test results
+[Tt]est[Rr]esults/
+TestResults/
+coverage*.json
+coverage*.xml
+*.coverage
+*.coveragexml
+*.trx
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.nuget/
+
+## Visual Studio / Rider user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.DotSettings.user
+.localhistory/
+
+## ReSharper / Rider caches
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+## Publish output
+[Pp]ublish/
+[Pp]rofiles/
+*.pubxml
+!*.pubxml.user
+
+## Build and code analysis tools
+*.binlog
+*.ncrunch*
+.*crunch*.local.xml
+BenchmarkDotNet.Artifacts/
+*.sarif
+
+## Entity Framework / databases (local)
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+
+## Secrets and local settings
+appsettings.*.local.json
+appsettings.Local.json
+secrets.json
+*.pfx
+*.p12
+.env
+.env.local
